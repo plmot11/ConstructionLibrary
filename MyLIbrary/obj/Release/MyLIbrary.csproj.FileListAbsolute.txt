@@ -1,0 +1,6 @@
+C:\Users\1290741\source\repos\WpfApp3\MyLIbrary\bin\Release\MyLIbrary.dll
+C:\Users\1290741\source\repos\WpfApp3\MyLIbrary\bin\Release\MyLIbrary.pdb
+C:\Users\1290741\source\repos\WpfApp3\MyLIbrary\obj\Release\MyLIbrary.csproj.AssemblyReference.cache
+C:\Users\1290741\source\repos\WpfApp3\MyLIbrary\obj\Release\MyLIbrary.csproj.CoreCompileInputs.cache
+C:\Users\1290741\source\repos\WpfApp3\MyLIbrary\obj\Release\MyLIbrary.dll
+C:\Users\1290741\source\repos\WpfApp3\MyLIbrary\obj\Release\MyLIbrary.pdb

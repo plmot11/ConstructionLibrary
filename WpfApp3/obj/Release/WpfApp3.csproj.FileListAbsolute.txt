@@ -1,0 +1,15 @@
+C:\Users\1290741\source\repos\WpfApp3\WpfApp3\bin\Release\WpfApp3.exe.config
+C:\Users\1290741\source\repos\WpfApp3\WpfApp3\bin\Release\WpfApp3.exe
+C:\Users\1290741\source\repos\WpfApp3\WpfApp3\bin\Release\WpfApp3.pdb
+C:\Users\1290741\source\repos\WpfApp3\WpfApp3\obj\Release\WpfApp3.csproj.AssemblyReference.cache
+C:\Users\1290741\source\repos\WpfApp3\WpfApp3\obj\Release\MainWindow.g.cs
+C:\Users\1290741\source\repos\WpfApp3\WpfApp3\obj\Release\App.g.cs
+C:\Users\1290741\source\repos\WpfApp3\WpfApp3\obj\Release\WpfApp3_MarkupCompile.cache
+C:\Users\1290741\source\repos\WpfApp3\WpfApp3\obj\Release\WpfApp3_MarkupCompile.lref
+C:\Users\1290741\source\repos\WpfApp3\WpfApp3\obj\Release\MainWindow.baml
+C:\Users\1290741\source\repos\WpfApp3\WpfApp3\obj\Release\WpfApp3.g.resources
+C:\Users\1290741\source\repos\WpfApp3\WpfApp3\obj\Release\WpfApp3.Properties.Resources.resources
+C:\Users\1290741\source\repos\WpfApp3\WpfApp3\obj\Release\WpfApp3.csproj.GenerateResource.cache
+C:\Users\1290741\source\repos\WpfApp3\WpfApp3\obj\Release\WpfApp3.csproj.CoreCompileInputs.cache
+C:\Users\1290741\source\repos\WpfApp3\WpfApp3\obj\Release\WpfApp3.exe
+C:\Users\1290741\source\repos\WpfApp3\WpfApp3\obj\Release\WpfApp3.pdb
